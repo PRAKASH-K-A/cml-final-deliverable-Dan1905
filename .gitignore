@@ -1,0 +1,93 @@
+# Maven
+target/
+*.jar
+*.war
+*.zip
+*.tar.gz
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+.classpath
+.c9/
+*.launch
+.project
+.pydevproject
+.settings/
+.sts4-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+*.iwx
+out/
+.gradle/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Node / Angular
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/browser/*
+
+# Quarkus
+application.properties.local
+.quarkus/
+
+# Logs
+*.log
+logs/
+
+# Database
+*.sql
+database/
+
+# FIX
+quickfixj.log
+runtime/
+
+# Frontend applications
+broker-front-end/
+exchange-front-end/
+
+# External scenarios and loadtest dashboard
+external-scenarios/
+loadtest-dashboard/
+
+# External scenario outputs
+results/
+
+# Generated validation reports
+validation-corrected-*.txt
+
+
+scripts/
+tests/
